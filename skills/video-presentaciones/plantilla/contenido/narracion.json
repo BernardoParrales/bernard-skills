@@ -1,0 +1,348 @@
+{
+ "voz": "es-MX-DaliaNeural",
+ "velocidad": "-8%",
+ "escenas": [
+  {
+   "id": "portada",
+   "texto": "Te presentamos Nimbo: la forma más simple de gestionar los pedidos de tu tienda.",
+   "audio": "audio/portada.mp3",
+   "finVozMs": 4778,
+   "palabras": [
+    {
+     "t": 104,
+     "n": "te"
+    },
+    {
+     "t": 227,
+     "n": "presentamos"
+    },
+    {
+     "t": 906,
+     "n": "nimbo"
+    },
+    {
+     "t": 1585,
+     "n": "la"
+    },
+    {
+     "t": 1694,
+     "n": "forma"
+    },
+    {
+     "t": 2034,
+     "n": "mas"
+    },
+    {
+     "t": 2319,
+     "n": "simple"
+    },
+    {
+     "t": 2659,
+     "n": "de"
+    },
+    {
+     "t": 2781,
+     "n": "gestionar"
+    },
+    {
+     "t": 3392,
+     "n": "los"
+    },
+    {
+     "t": 3569,
+     "n": "pedidos"
+    },
+    {
+     "t": 4058,
+     "n": "de"
+    },
+    {
+     "t": 4194,
+     "n": "tu"
+    },
+    {
+     "t": 4330,
+     "n": "tienda"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Te presentamos Nimbo:",
+     "startMs": 104,
+     "endMs": 1585
+    },
+    {
+     "text": "la forma más simple de gestionar los pedidos de tu tienda.",
+     "startMs": 1585,
+     "endMs": 5128
+    }
+   ]
+  },
+  {
+   "id": "problema",
+   "texto": "Hoy, tres de cada diez pedidos llegan tarde. ¿La razón? Un inventario desactualizado y avisos que nadie ve a tiempo.",
+   "audio": "audio/problema.mp3",
+   "finVozMs": 9470,
+   "palabras": [
+    {
+     "t": 104,
+     "n": "hoy"
+    },
+    {
+     "t": 675,
+     "n": "tres"
+    },
+    {
+     "t": 947,
+     "n": "de"
+    },
+    {
+     "t": 1069,
+     "n": "cada"
+    },
+    {
+     "t": 1395,
+     "n": "diez"
+    },
+    {
+     "t": 1789,
+     "n": "pedidos"
+    },
+    {
+     "t": 2333,
+     "n": "llegan"
+    },
+    {
+     "t": 2740,
+     "n": "tarde"
+    },
+    {
+     "t": 4090,
+     "n": "la"
+    },
+    {
+     "t": 4293,
+     "n": "razon"
+    },
+    {
+     "t": 5761,
+     "n": "un"
+    },
+    {
+     "t": 5910,
+     "n": "inventario"
+    },
+    {
+     "t": 6454,
+     "n": "desactualizado"
+    },
+    {
+     "t": 7391,
+     "n": "y"
+    },
+    {
+     "t": 7527,
+     "n": "avisos"
+    },
+    {
+     "t": 8043,
+     "n": "que"
+    },
+    {
+     "t": 8179,
+     "n": "nadie"
+    },
+    {
+     "t": 8628,
+     "n": "ve"
+    },
+    {
+     "t": 8859,
+     "n": "a"
+    },
+    {
+     "t": 8967,
+     "n": "tiempo"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Hoy, tres de cada diez pedidos llegan tarde.",
+     "startMs": 104,
+     "endMs": 4090
+    },
+    {
+     "text": "¿La razón?",
+     "startMs": 4090,
+     "endMs": 5761
+    },
+    {
+     "text": "Un inventario desactualizado y avisos que nadie ve a tiempo.",
+     "startMs": 5761,
+     "endMs": 9820
+    }
+   ]
+  },
+  {
+   "id": "como-funciona",
+   "texto": "Con Nimbo, cada pedido se registra al instante. El inventario se actualiza solo. Y tu cliente recibe el aviso de entrega en tiempo real.",
+   "audio": "audio/como-funciona.mp3",
+   "finVozMs": 10666,
+   "palabras": [
+    {
+     "t": 104,
+     "n": "con"
+    },
+    {
+     "t": 322,
+     "n": "nimbo"
+    },
+    {
+     "t": 1096,
+     "n": "cada"
+    },
+    {
+     "t": 1368,
+     "n": "pedido"
+    },
+    {
+     "t": 1816,
+     "n": "se"
+    },
+    {
+     "t": 1993,
+     "n": "registra"
+    },
+    {
+     "t": 2672,
+     "n": "al"
+    },
+    {
+     "t": 2781,
+     "n": "instante"
+    },
+    {
+     "t": 4402,
+     "n": "el"
+    },
+    {
+     "t": 4565,
+     "n": "inventario"
+    },
+    {
+     "t": 5204,
+     "n": "se"
+    },
+    {
+     "t": 5340,
+     "n": "actualiza"
+    },
+    {
+     "t": 5965,
+     "n": "solo"
+    },
+    {
+     "t": 7364,
+     "n": "y"
+    },
+    {
+     "t": 7514,
+     "n": "tu"
+    },
+    {
+     "t": 7663,
+     "n": "cliente"
+    },
+    {
+     "t": 8084,
+     "n": "recibe"
+    },
+    {
+     "t": 8601,
+     "n": "el"
+    },
+    {
+     "t": 8736,
+     "n": "aviso"
+    },
+    {
+     "t": 9144,
+     "n": "de"
+    },
+    {
+     "t": 9226,
+     "n": "entrega"
+    },
+    {
+     "t": 9728,
+     "n": "en"
+    },
+    {
+     "t": 9878,
+     "n": "tiempo"
+    },
+    {
+     "t": 10231,
+     "n": "real"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Con Nimbo, cada pedido se registra al instante.",
+     "startMs": 104,
+     "endMs": 4402
+    },
+    {
+     "text": "El inventario se actualiza solo.",
+     "startMs": 4402,
+     "endMs": 7364
+    },
+    {
+     "text": "Y tu cliente recibe el aviso de entrega en tiempo real.",
+     "startMs": 7364,
+     "endMs": 11016
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "texto": "Nimbo. Empieza gratis hoy mismo.",
+   "audio": "audio/cierre.mp3",
+   "finVozMs": 3437,
+   "palabras": [
+    {
+     "t": 103,
+     "n": "nimbo"
+    },
+    {
+     "t": 1658,
+     "n": "empieza"
+    },
+    {
+     "t": 2228,
+     "n": "gratis"
+    },
+    {
+     "t": 2785,
+     "n": "hoy"
+    },
+    {
+     "t": 2962,
+     "n": "mismo"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Nimbo.",
+     "startMs": 103,
+     "endMs": 1658
+    },
+    {
+     "text": "Empieza gratis hoy mismo.",
+     "startMs": 1658,
+     "endMs": 3787
+    }
+   ]
+  }
+ ]
+}

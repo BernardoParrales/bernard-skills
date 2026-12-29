@@ -1,0 +1,17 @@
+<!doctype html>
+<!-- Página ficticia para probar captura/tomas.mjs. -->
+<html lang="es"><meta charset="utf-8"><title>Nimbo (demo)</title>
+<style>
+body{font:20px system-ui,sans-serif;margin:0;background:#f3f6fb;color:#16233b}
+header{background:#13294a;color:#fff;padding:22px 60px;font-size:28px;font-weight:700}
+main{padding:44px 60px}
+button{font:inherit;font-weight:700;background:#168a7b;color:#fff;border:0;border-radius:10px;padding:14px 28px}
+li{background:#fff;border-radius:12px;margin:14px 0;padding:20px 26px;list-style:none;display:flex;justify-content:space-between}
+ul{padding:0}
+</style>
+<header>Nimbo</header>
+<main><h1>Pedidos</h1><button id="nuevo">Nuevo pedido</button>
+<ul id="lista"><li><span>Pedido 101 · Ana Ejemplo</span><b>Entregado</b></li><li><span>Pedido 102 · Luis Ejemplo</span><b>En camino</b></li></ul></main>
+<script>
+nuevo.onclick=()=>lista.insertAdjacentHTML('beforeend','<li id="ultimo"><span>Pedido 103 · Eva Ejemplo</span><b>Registrado</b></li>')
+</script></html>

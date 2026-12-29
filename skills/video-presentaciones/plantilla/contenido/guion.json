@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "titulo": "Nimbo",
+    "cliente": "Demo de la plantilla",
+    "idioma": "es-MX",
+    "voz": "es-MX-DaliaNeural",
+    "velocidad": "-8%",
+    "sinVoz": false,
+    "subtitulos": true,
+    "resolucion": {"ancho": 1920, "alto": 1080},
+    "fps": 30
+  },
+  "tema": {
+    "colores": {
+      "fondo": "#0A1628",
+      "fondo2": "#10233F",
+      "panel": "#13294A",
+      "panelClaro": "#1A3560",
+      "borde": "#2B4A78",
+      "texto": "#F2F6FC",
+      "tenue": "#9DB2D0",
+      "acento": "#39C6B5",
+      "azul": "#5B9BFF",
+      "ambar": "#F2B544",
+      "rojo": "#F0716B",
+      "verde": "#5FD08A"
+    },
+    "fuentes": {"titulos": "Sora", "texto": "Inter"},
+    "logo": "demo/logo.svg"
+  },
+  "escenas": [
+    {
+      "id": "portada",
+      "tipo": "portada",
+      "encabezado": "Nimbo",
+      "subtitulo": "Los pedidos de tu tienda, en un solo lugar",
+      "narracion": "Te presentamos Nimbo: la forma más simple de gestionar los pedidos de tu tienda."
+    },
+    {
+      "id": "problema",
+      "tipo": "cifra",
+      "titulo": "El problema",
+      "narracion": "Hoy, tres de cada diez pedidos llegan tarde. ¿La razón? Un inventario desactualizado y avisos que nadie ve a tiempo.",
+      "cifra": {
+        "valor": 30,
+        "sufijo": " %",
+        "etiqueta": "de los pedidos llega tarde",
+        "tono": "rojo",
+        "cuando": "tres de cada diez"
+      },
+      "texto": "Cada retraso es un cliente que quizá no vuelve.",
+      "puntos": [
+        {"titulo": "Inventario desactualizado", "detalle": "Se vende lo que ya no hay en bodega", "icono": "caja", "cuando": "un inventario desactualizado"},
+        {"titulo": "Avisos que nadie ve", "detalle": "Correos y hojas de cálculo dispersos", "icono": "campana", "cuando": "avisos que nadie ve"}
+      ]
+    },
+    {
+      "id": "como-funciona",
+      "tipo": "flujo",
+      "titulo": "Cómo funciona",
+      "narracion": "Con Nimbo, cada pedido se registra al instante. El inventario se actualiza solo. Y tu cliente recibe el aviso de entrega en tiempo real.",
+      "pasos": [
+        {"titulo": "Pedido registrado", "detalle": "Desde la tienda en línea o el mostrador", "icono": "documento", "cuando": "cada pedido se registra"},
+        {"titulo": "Inventario al día", "detalle": "Existencias sincronizadas en segundos", "icono": "base", "cuando": "el inventario se actualiza"},
+        {"titulo": "Cliente avisado", "detalle": "Seguimiento de la entrega en tiempo real", "icono": "mensaje", "cuando": "tu cliente recibe"}
+      ]
+    },
+    {
+      "id": "cierre",
+      "tipo": "cierre",
+      "encabezado": "Empieza hoy con Nimbo",
+      "subtitulo": "Gratis durante 30 días, sin tarjeta",
+      "contacto": "nimbo.example",
+      "narracion": "Nimbo. Empieza gratis hoy mismo."
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "lista": {
+    "img": "tomas/lista.jpg",
+    "url": "nimbo.example/pedidos",
+    "clic": [
+      155,
+      260
+    ]
+  },
+  "registrado": {
+    "img": "tomas/registrado.jpg",
+    "url": "nimbo.example/pedidos",
+    "resalta": [
+      60,
+      469,
+      1246,
+      67
+    ]
+  }
+}

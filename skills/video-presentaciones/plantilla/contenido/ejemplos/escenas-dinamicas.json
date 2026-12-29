@@ -1,0 +1,19 @@
+{
+  "meta": {
+    "titulo": "Una tarde libre",
+    "idioma": "es-MX",
+    "voz": "es-MX-JorgeNeural",
+    "velocidad": "-3%",
+    "resolucion": {"ancho": 1080, "alto": 1350},
+    "fps": 30
+  },
+  "tema": {
+    "colores": {"fondo": "#101426", "fondo2": "#232A55", "panel": "#1C2342", "panelClaro": "#2A3360", "borde": "#3D4880", "texto": "#F6F5FF", "tenue": "#B4BCE0", "acento": "#FFB84D", "azul": "#7FB2FF", "ambar": "#FFB84D", "rojo": "#FF7B72", "verde": "#5FD99A"},
+    "fuentes": {"titulos": "Inter", "texto": "Inter"}
+  },
+  "escenas": [
+    {"id": "portada", "tipo": "dibujo", "dibujo": "portada", "antes": 0.2, "narracion": "Esta es la historia de cómo Lucía dejó de repetir el mismo trabajo todas las tardes."},
+    {"id": "cambio", "tipo": "dibujo", "dibujo": "cambio", "cola": 0.6, "narracion": "Correos, informes y citas, siempre los mismos pasos. Hasta que le pasó esa parte a un agente, que ahora le deja todo en orden."},
+    {"id": "cierre", "tipo": "dibujo", "dibujo": "cierre", "cola": 1.5, "narracion": "Y tú, ¿qué trabajo repites cada semana?"}
+  ]
+}

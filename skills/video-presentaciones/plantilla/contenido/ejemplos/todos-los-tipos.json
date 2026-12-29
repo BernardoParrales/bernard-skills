@@ -1,0 +1,186 @@
+{
+  "meta": {
+    "titulo": "Catálogo de escenas",
+    "cliente": "Plantilla",
+    "idioma": "es-MX",
+    "sinVoz": true,
+    "resolucion": {"ancho": 1920, "alto": 1080},
+    "fps": 30
+  },
+  "tema": {
+    "colores": {
+      "fondo": "#14102B",
+      "fondo2": "#241B4D",
+      "panel": "#221A47",
+      "panelClaro": "#30266A",
+      "borde": "#463A8C",
+      "texto": "#F5F3FF",
+      "tenue": "#B4ACD9",
+      "acento": "#F2B544",
+      "azul": "#7AA7FF",
+      "ambar": "#FF9E6B",
+      "rojo": "#FF6F91",
+      "verde": "#5FD08A"
+    },
+    "fuentes": {"titulos": "Space Grotesk", "texto": "DM Sans"},
+    "logo": "demo/logo.svg"
+  },
+  "escenas": [
+    {
+      "id": "portada",
+      "tipo": "portada",
+      "etiqueta": "Propuesta 2027",
+      "encabezado": "Catálogo de escenas",
+      "subtitulo": "Los tipos de escena de la plantilla, en modo sin voz",
+      "pie": "Equipo de Producto · Marzo de 2027",
+      "duracion": 4
+    },
+    {
+      "id": "cifra",
+      "tipo": "cifra",
+      "titulo": "Problema con cifra animada",
+      "narracion": "La cifra cuenta hasta su valor mientras el texto de apoyo explica el problema.",
+      "cifra": {"valor": 1480, "prefijo": "$", "sufijo": " M", "etiqueta": "en pedidos sin conciliar cada año"},
+      "texto": "Un dato grande, una idea clara.",
+      "puntos": [
+        {"titulo": "Procesos manuales", "detalle": "Dependen de una sola persona", "icono": "persona"},
+        {"titulo": "Plazos vencidos", "detalle": "Generan costos que nadie presupuestó", "icono": "reloj"}
+      ]
+    },
+    {
+      "id": "puntos",
+      "tipo": "puntos",
+      "titulo": "Lista de puntos",
+      "narracion": "Cada punto aparece a su turno, con un icono o con su número.",
+      "puntos": [
+        {"titulo": "Rápido de implementar", "detalle": "Listo en dos semanas, sin cambiar tus sistemas", "icono": "rayo"},
+        {"titulo": "Seguro por diseño", "detalle": "Cifrado de extremo a extremo y bitácora de cambios", "icono": "escudo"},
+        {"titulo": "Medible", "detalle": "Tablero con indicadores en tiempo real", "icono": "grafico"},
+        {"titulo": "Sin icono: se numera solo"}
+      ]
+    },
+    {
+      "id": "flujo",
+      "tipo": "flujo",
+      "titulo": "Flujo de pasos",
+      "narracion": "Las cajas se conectan con flechas que se dibujan al avanzar la explicación.",
+      "pasos": [
+        {"titulo": "Solicitud", "detalle": "El cliente inicia el trámite", "icono": "documento"},
+        {"titulo": "Validación", "detalle": "Reglas automáticas", "icono": "lupa"},
+        {"titulo": "Aprobación", "detalle": "Un responsable confirma", "icono": "visto"},
+        {"titulo": "Notificación", "detalle": "Aviso a todas las partes", "icono": "campana"}
+      ]
+    },
+    {
+      "id": "arquitectura",
+      "tipo": "arquitectura",
+      "titulo": "Arquitectura por capas",
+      "narracion": "Capas, nodos y conexiones se describen en el guion; el diagrama se traza solo.",
+      "capas": [
+        {
+          "titulo": "Canales",
+          "nodos": [
+            {"id": "web", "titulo": "Portal web", "icono": "globo"},
+            {"id": "app", "titulo": "App móvil", "icono": "movil"}
+          ]
+        },
+        {
+          "titulo": "Servicios",
+          "nodos": [
+            {"id": "api", "titulo": "API", "detalle": "Autenticación y reglas", "icono": "servidor"},
+            {"id": "motor", "titulo": "Motor de procesos", "detalle": "Orquesta cada paso", "icono": "engranaje"},
+            {"id": "avisos", "titulo": "Notificaciones", "icono": "campana"}
+          ]
+        },
+        {
+          "titulo": "Datos",
+          "nodos": [
+            {"id": "bd", "titulo": "Base de datos", "icono": "base"},
+            {"id": "bitacora", "titulo": "Bitácora", "detalle": "Auditoría", "icono": "documento"}
+          ]
+        }
+      ],
+      "conexiones": [
+        {"de": "web", "a": "api"},
+        {"de": "app", "a": "api"},
+        {"de": "api", "a": "motor", "etiqueta": "REST"},
+        {"de": "motor", "a": "avisos", "punteada": true},
+        {"de": "motor", "a": "bd"},
+        {"de": "motor", "a": "bitacora", "punteada": true}
+      ]
+    },
+    {
+      "id": "comparacion",
+      "tipo": "comparacion",
+      "titulo": "Comparación",
+      "narracion": "Una tabla para comparar el antes y el después, planes o alternativas.",
+      "columnas": ["Hoy", "Con la solución"],
+      "destacada": 1,
+      "filas": [
+        {"concepto": "Tiempo de respuesta", "valores": ["3 días", "5 minutos"]},
+        {"concepto": "Trabajo manual", "valores": ["Alto", "Mínimo"]},
+        {"concepto": "Trazabilidad completa", "valores": [false, true]},
+        {"concepto": "Alertas automáticas", "valores": ["no", "sí"]}
+      ]
+    },
+    {
+      "id": "tarjetas",
+      "tipo": "tarjetas",
+      "titulo": "Tarjetas: alcance por bloques",
+      "narracion": "Las tarjetas sirven para mostrar el alcance por bloques, beneficios o planes.",
+      "tarjetas": [
+        {"etiqueta": "Bloque 1", "titulo": "Núcleo", "detalle": "Lo indispensable para operar", "icono": "caja", "puntos": ["Registro de solicitudes", "Reglas básicas"]},
+        {"etiqueta": "Bloque 2", "titulo": "Automatización", "detalle": "Menos pasos manuales", "icono": "engranaje", "puntos": ["Aprobaciones", "Notificaciones"]},
+        {"etiqueta": "Bloque 3", "titulo": "Analítica", "detalle": "Decisiones con datos", "icono": "grafico", "puntos": ["Tablero", "Reportes programados"]}
+      ]
+    },
+    {
+      "id": "checklist",
+      "tipo": "checklist",
+      "titulo": "Próximos pasos",
+      "narracion": "Y una lista de verificación para cerrar con los próximos pasos.",
+      "items": [
+        {"texto": "Validar el alcance", "detalle": "Revisión conjunta de los tres bloques", "etiqueta": "Semana 1"},
+        {"texto": "Definir responsables", "etiqueta": "Semana 1"},
+        {"texto": "Preparar el ambiente de pruebas", "detalle": "Accesos y datos de ejemplo", "etiqueta": "Semana 2"},
+        {"texto": "Arrancar el piloto", "etiqueta": "Semana 3"}
+      ]
+    },
+    {
+      "id": "cita",
+      "tipo": "cita",
+      "cita": "Pasamos de perseguir pendientes en hojas de cálculo a verlo todo en una sola pantalla.",
+      "autor": "Laura Méndez",
+      "cargo": "Directora de Operaciones, Empresa Ejemplo",
+      "duracion": 6
+    },
+    {
+      "id": "imagen",
+      "tipo": "imagen",
+      "titulo": "Imagen o captura con zoom",
+      "src": "demo/panel.svg",
+      "pie": "Captura ilustrativa: el zoom se acerca al punto de interés",
+      "zoom": {"desde": 1, "hasta": 1.25, "foco": [70, 35]},
+      "duracion": 6
+    },
+    {
+      "id": "recorrido",
+      "tipo": "recorrido",
+      "seccion": "Pedidos",
+      "narracion": "El recorrido muestra una app con capturas reales. Aquí se pulsa el botón y aparece el pedido nuevo.",
+      "vista": {"ancho": 1366, "alto": 724},
+      "pasos": [
+        {"img": "tomas/lista.jpg", "url": "nimbo.example/pedidos", "clic": [155, 260]},
+        {"img": "tomas/registrado.jpg", "url": "nimbo.example/pedidos", "resalta": [60, 469, 1246, 67], "nota": "Pedido registrado", "cuando": "aparece el pedido"}
+      ]
+    },
+    {
+      "id": "cierre",
+      "tipo": "cierre",
+      "encabezado": "Gracias",
+      "subtitulo": "¿Agendamos la siguiente sesión?",
+      "contacto": "contacto@empresa.example",
+      "duracion": 4
+    }
+  ]
+}

@@ -1,0 +1,8 @@
+node_modules/
+out/
+.cache/
+.venv/
+__pycache__/
+# Skills de agentes: se restauran con `npx skills add remotion-dev/skills`
+.agents/
+.claude/

@@ -1,0 +1,249 @@
+{
+ "voz": "es-MX-JorgeNeural",
+ "velocidad": "-3%",
+ "escenas": [
+  {
+   "id": "portada",
+   "texto": "Esta es la historia de cómo Lucía dejó de repetir el mismo trabajo todas las tardes.",
+   "audio": "audio/escenas-dinamicas/portada.mp3",
+   "finVozMs": 4960,
+   "palabras": [
+    {
+     "t": 102,
+     "n": "esta"
+    },
+    {
+     "t": 450,
+     "n": "es"
+    },
+    {
+     "t": 604,
+     "n": "la"
+    },
+    {
+     "t": 681,
+     "n": "historia"
+    },
+    {
+     "t": 1132,
+     "n": "de"
+    },
+    {
+     "t": 1248,
+     "n": "como"
+    },
+    {
+     "t": 1493,
+     "n": "lucia"
+    },
+    {
+     "t": 1893,
+     "n": "dejo"
+    },
+    {
+     "t": 2202,
+     "n": "de"
+    },
+    {
+     "t": 2318,
+     "n": "repetir"
+    },
+    {
+     "t": 2821,
+     "n": "el"
+    },
+    {
+     "t": 2937,
+     "n": "mismo"
+    },
+    {
+     "t": 3323,
+     "n": "trabajo"
+    },
+    {
+     "t": 3813,
+     "n": "todas"
+    },
+    {
+     "t": 4238,
+     "n": "las"
+    },
+    {
+     "t": 4393,
+     "n": "tardes"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Esta es la historia de cómo Lucía dejó de",
+     "startMs": 102,
+     "endMs": 2318
+    },
+    {
+     "text": "repetir el mismo trabajo todas las tardes.",
+     "startMs": 2318,
+     "endMs": 5310
+    }
+   ]
+  },
+  {
+   "id": "cambio",
+   "texto": "Correos, informes y citas, siempre los mismos pasos. Hasta que le pasó esa parte a un agente, que ahora le deja todo en orden.",
+   "audio": "audio/escenas-dinamicas/cambio.mp3",
+   "finVozMs": 8995,
+   "palabras": [
+    {
+     "t": 102,
+     "n": "correos"
+    },
+    {
+     "t": 926,
+     "n": "informes"
+    },
+    {
+     "t": 1455,
+     "n": "y"
+    },
+    {
+     "t": 1519,
+     "n": "citas"
+    },
+    {
+     "t": 2228,
+     "n": "siempre"
+    },
+    {
+     "t": 2718,
+     "n": "los"
+    },
+    {
+     "t": 2911,
+     "n": "mismos"
+    },
+    {
+     "t": 3336,
+     "n": "pasos"
+    },
+    {
+     "t": 4768,
+     "n": "hasta"
+    },
+    {
+     "t": 5103,
+     "n": "que"
+    },
+    {
+     "t": 5245,
+     "n": "le"
+    },
+    {
+     "t": 5361,
+     "n": "paso"
+    },
+    {
+     "t": 5683,
+     "n": "esa"
+    },
+    {
+     "t": 5902,
+     "n": "parte"
+    },
+    {
+     "t": 6237,
+     "n": "a"
+    },
+    {
+     "t": 6289,
+     "n": "un"
+    },
+    {
+     "t": 6443,
+     "n": "agente"
+    },
+    {
+     "t": 7191,
+     "n": "que"
+    },
+    {
+     "t": 7345,
+     "n": "ahora"
+    },
+    {
+     "t": 7655,
+     "n": "le"
+    },
+    {
+     "t": 7784,
+     "n": "deja"
+    },
+    {
+     "t": 8119,
+     "n": "todo"
+    },
+    {
+     "t": 8454,
+     "n": "en"
+    },
+    {
+     "t": 8557,
+     "n": "orden"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Correos, informes y citas, siempre los mismos pasos.",
+     "startMs": 102,
+     "endMs": 4768
+    },
+    {
+     "text": "Hasta que le pasó esa parte a un agente, que ahora le deja todo en orden.",
+     "startMs": 4768,
+     "endMs": 9345
+    }
+   ]
+  },
+  {
+   "id": "cierre",
+   "texto": "Y tú, ¿qué trabajo repites cada semana?",
+   "audio": "audio/escenas-dinamicas/cierre.mp3",
+   "finVozMs": 2692,
+   "palabras": [
+    {
+     "t": 102,
+     "n": "y"
+    },
+    {
+     "t": 269,
+     "n": "tu"
+    },
+    {
+     "t": 810,
+     "n": "que"
+    },
+    {
+     "t": 952,
+     "n": "trabajo"
+    },
+    {
+     "t": 1377,
+     "n": "repites"
+    },
+    {
+     "t": 1893,
+     "n": "cada"
+    },
+    {
+     "t": 2163,
+     "n": "semana"
+    }
+   ],
+   "subtitulos": [
+    {
+     "text": "Y tú, ¿qué trabajo repites cada semana?",
+     "startMs": 102,
+     "endMs": 3042
+    }
+   ]
+  }
+ ]
+}
